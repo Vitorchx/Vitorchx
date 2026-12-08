@@ -16,13 +16,13 @@
 <h3 align="center">Métricas</h3>
 
 <p align="center">
-  <img width="49%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
-  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </p>
 
 <p align="center">
-  <img width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
-  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
 </p>
 
 ---
