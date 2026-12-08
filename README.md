@@ -16,8 +16,14 @@
 ### Métricas
 
 <p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Vitorchx&show_icons=true&theme=transparent&hide_border=true&count_private=true" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vitorchx&layout=compact&theme=transparent&hide_border=true&langs_count=5" />
+  <img src="https://img.shields.io/github/followers/Vitorchx?style=flat-square&label=Seguidores&color=2F81F7" />
+  <img src="https://img.shields.io/github/languages/top/Vitorchx/credit-application-system?style=flat-square&label=Linguagem%20principal&color=2F81F7" />
+  <img src="https://img.shields.io/github/last-commit/Vitorchx/credit-application-system?style=flat-square&label=Último%20commit&color=2F81F7" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/github/languages/code-size/Vitorchx/credit-application-system?style=flat-square&label=Tamanho%20do%20código&color=2F81F7" />
+  <img src="https://img.shields.io/github/repo-size/Vitorchx/WebUdemy?style=flat-square&label=WebUdemy&color=2F81F7" />
 </p>
 
 ### Projetos
