@@ -2,33 +2,36 @@
 
 <p align="center">
   Formado em Análise e Desenvolvimento de Sistemas<br/>
-  <a href="https://www.linkedin.com/in/vitor-coelho26/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/vitor-coelho26/">
+    <img src="https://img.shields.io/badge/LinkedIn-Vitor_Coelho-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,kotlin,js,html,css" />
 </p>
 
 ---
 
-### Tecnologias
+<h3 align="center">Métricas</h3>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,kotlin,js,html,css" />
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
 </p>
 
-### Métricas
-
-<p>
-  <img src="https://img.shields.io/github/followers/Vitorchx?style=flat-square&label=Seguidores&color=2F81F7" />
-  <img src="https://img.shields.io/github/languages/top/Vitorchx/credit-application-system?style=flat-square&label=Linguagem%20principal&color=2F81F7" />
-  <img src="https://img.shields.io/github/last-commit/Vitorchx/credit-application-system?style=flat-square&label=Último%20commit&color=2F81F7" />
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </p>
 
-<p>
-  <img src="https://img.shields.io/github/languages/code-size/Vitorchx/credit-application-system?style=flat-square&label=Tamanho%20do%20código&color=2F81F7" />
-  <img src="https://img.shields.io/github/repo-size/Vitorchx/WebUdemy?style=flat-square&label=WebUdemy&color=2F81F7" />
+---
+
+<h3 align="center">Projetos</h3>
+
+<p align="center">
+  <a href="https://github.com/Vitorchx/WebUdemy">WebUdemy</a> ·
+  <a href="https://github.com/Vitorchx/Bootcamp-TQI-Kotlin">Bootcamp-TQI-Kotlin</a> ·
+  <a href="https://github.com/Vitorchx/credit-application-system">credit-application-system</a> ·
+  <a href="https://github.com/Vitorchx/Exercicio-AlgaWorks">Exercicio-AlgaWorks</a>
 </p>
-
-### Projetos
-
-- [**WebUdemy**](https://github.com/Vitorchx/WebUdemy): estudos de desenvolvimento web (JavaScript)
-- [**Bootcamp-TQI-Kotlin**](https://github.com/Vitorchx/Bootcamp-TQI-Kotlin): projetos do bootcamp (Kotlin)
-- [**credit-application-system**](https://github.com/Vitorchx/credit-application-system): sistema de solicitação de crédito (Kotlin)
-- [**Exercicio-AlgaWorks**](https://github.com/Vitorchx/Exercicio-AlgaWorks): exercícios de lógica (Java)
