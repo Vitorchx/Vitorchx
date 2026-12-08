@@ -66,7 +66,7 @@
 | Projeto | Descrição | Tecnologia |
 |---|---|---|
 | [WebUdemy](https://github.com/Vitorchx/WebUdemy) | Projeto de estudos em desenvolvimento web | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) |
-| [Bootcamp-TQI-Kotlin](https://github.com/Vitorchx/Bootcamp-TQI-Kotlin) | Projetos do bootcamp de Kotlin | ![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white) |
+| [Bootcamp-TQI-Kotlin](https://github.com/Vitorchx/Bootcamp-TQI-Kotlin) | Projetos do bootcamp de Kotlin | ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?logo=kotlin&logoColor=white) |
 | [credit-application-system](https://github.com/Vitorchx/credit-application-system) | Sistema de solicitação de crédito | ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?logo=kotlin&logoColor=white) |
 | [Exercicio-AlgaWorks](https://github.com/Vitorchx/Exercicio-AlgaWorks) | Exercícios do curso de lógica | ![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white) |
 
