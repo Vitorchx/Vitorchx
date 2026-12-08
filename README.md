@@ -16,7 +16,7 @@
 <h3 align="center">Métricas</h3>
 
 <p align="center">
-  <img width="60%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
+  <img width="70%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
 </p>
 
 <p align="center">
