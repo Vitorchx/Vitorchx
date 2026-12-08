@@ -2,7 +2,7 @@
 
 <p align="center">
   Desenvolvedor formado em Análise e Desenvolvimento de Sistemas<br/>
-  Foco em Java, Kotlin e desenvolvimento web
+  Foco em Java, Kotlin
 </p>
 
 <p align="center">
