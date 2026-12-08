@@ -1,5 +1,7 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Olá%2C+eu+sou+o+Vitor+Coelho+👋;Desenvolvedor+em+evolução+🚀;Java+%7C+Kotlin+%7C+JavaScript" alt="Typing SVG" />
+  <a href="https://github.com/Vitorchx">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Ola%2C+eu+sou+o+Vitor+Coelho;Desenvolvedor+em+evolucao;Java+%7C+Kotlin+%7C+JavaScript" alt="Vitor Coelho" />
+  </a>
 </h1>
 
 <p align="center">
